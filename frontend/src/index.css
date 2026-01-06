@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Professional section styling */
+.result-section {
+  @apply border border-gray-200 rounded-lg overflow-hidden hover:shadow-lg transition-shadow duration-200;
+}
+
+.result-section-header {
+  @apply w-full flex items-center justify-between bg-gradient-to-r from-slate-50 via-blue-50 to-blue-100 p-5 hover:from-slate-100 hover:via-blue-100 hover:to-blue-200 transition-colors duration-200 border-l-4 border-blue-500;
+}
+
+.result-section-content {
+  @apply p-6 bg-white;
+}
+
+/* Reference list styling */
+.reference-list {
+  @apply space-y-4 list-none;
+}
+
+.reference-item {
+  @apply flex gap-4;
+}
+
+.reference-number {
+  @apply inline-flex items-center justify-center min-w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-blue-600 text-white text-sm font-bold flex-shrink-0 shadow-sm;
+}
+
+/* Content list styling */
+.content-list {
+  @apply space-y-3 list-none;
+}
+
+.content-item {
+  @apply flex gap-4;
+}
+
+.content-number {
+  @apply inline-flex items-center justify-center min-w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-blue-600 text-white text-sm font-bold flex-shrink-0 shadow-sm;
+}
+
+/* Prose styling */
+.prose-content {
+  @apply text-gray-700 leading-relaxed whitespace-pre-wrap text-base;
+}
